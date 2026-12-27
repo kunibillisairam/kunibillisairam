@@ -1,7 +1,7 @@
 <div align="center">
 
   <h1>KUNIBILLI SAIRAM</h1>
-  <h3>B.E. CSE Student | Aspiring Data Analyst/Scientist</h3>
+  <h3>B.E. CSE Student | Aspiring Data Analyst / Scientist</h3>
   
   <p><i>Building Predictive Machine Learning Systems, Data Analytics Pipelines & Responsive Web Applications</i></p>
 
